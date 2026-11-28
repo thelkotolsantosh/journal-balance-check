@@ -1,0 +1,5 @@
+journal,line,account,debit,credit
+J001,1,Cash,125.25,
+J002,1,Expense,40,
+J001,2,Revenue,,125.25
+J002,2,Payable,,39.50
